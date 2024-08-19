@@ -27,3 +27,16 @@ capabilities:
 4️⃣ containerd настраивает окружение контейнера: создаёт файловую систему контейнера, сетевые интерфейсы и прочие способы изоляции.
 5️⃣ containerd делегирует создание и запуск контейнера runC.
 6️⃣ Когда контейнер запущен, containerd наблюдает за статусом контейнера и управляет его жизненным циклом.
+
+
+
+
+
+Ссылки на полезные материалы
+Все команды Docker [в официальной документации](https://docs.docker.com/reference/cli/docker/).
+Команды для остановки контейнеров: 
+команда docker stop [в документации](https://docs.docker.com/reference/cli/docker/container/stop/);
+команда docker kill [в документации](https://docs.docker.com/reference/cli/docker/container/kill/).
+Подробнее про сигналы команд docker stop и docker kill [в Linux man pages](https://man7.org/linux/man-pages/man7/signal.7.html).
+Параметры команды docker exec в [официальной документации](https://docs.docker.com/reference/cli/docker/container/exec/).
+В следующем уроке подведём итоги темы.
