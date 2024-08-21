@@ -45,3 +45,15 @@ capabilities:
 [документации](https://docs.docker.com/reference/cli/docker/image/build/).
 
 ![Image-9](https://github.com/user-attachments/assets/7691f155-5639-40cf-b110-31885bb1683a)
+
+
+📚 Полный список вы можете найти в [документации Docker](https://docs.docker.com/reference/dockerfile/).
+
+
+📚 Полезные ссылки на документацию Docker
+Про [инструкции](https://docs.docker.com/reference/dockerfile/#add).
+Про [совместное использование CMD и ENTRYPOINT](https://docs.docker.com/reference/dockerfile/#understand-how-cmd-and-entrypoint-interact).
+Про [опции при сборке образа контейнера.](https://docs.docker.com/reference/cli/docker/image/build/#options)
+Реестр образов 
+[Docker Hub](https://hub.docker.com/).
+
