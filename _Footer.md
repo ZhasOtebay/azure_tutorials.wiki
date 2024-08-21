@@ -44,4 +44,4 @@ capabilities:
 
 [документации](https://docs.docker.com/reference/cli/docker/image/build/).
 
-
+![Image-9](https://github.com/user-attachments/assets/7691f155-5639-40cf-b110-31885bb1683a)
