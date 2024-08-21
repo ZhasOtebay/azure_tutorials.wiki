@@ -40,3 +40,8 @@ capabilities:
 Подробнее про сигналы команд docker stop и docker kill [в Linux man pages](https://man7.org/linux/man-pages/man7/signal.7.html).
 Параметры команды docker exec в [официальной документации](https://docs.docker.com/reference/cli/docker/container/exec/).
 В следующем уроке подведём итоги темы.
+
+
+[документации](https://docs.docker.com/reference/cli/docker/image/build/).
+
+
