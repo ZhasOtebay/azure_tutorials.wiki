@@ -57,3 +57,5 @@ capabilities:
 Реестр образов 
 [Docker Hub](https://hub.docker.com/).
 
+
+📚 [Удобная утилита dive](https://github.com/wagoodman/dive) для анализа слоёв сборки:
