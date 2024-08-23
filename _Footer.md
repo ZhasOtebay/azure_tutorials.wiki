@@ -85,5 +85,28 @@ cat ~/toolbox-sa-key.json | docker login \
   --password-stdin \
   cr.yandex 
 
+ 
+
+
+Как работает плагин Docker Buildx
+
+Чтобы посмотреть, какие платформы доступны для сборки с помощью Buildx выполните команду:
+docker buildx ls 
+
+Чтобы установить дополнительные эмуляторы на yc-toolbox, необходимо выполнить команду, которая установит дополнительные эмуляторы QEMU:
+docker run --privileged --rm tonistiigi/binfmt --install all 
+
+
+Сборка образа с помощью Buildx
+Перед тем, как создать мультиплатформенный образ, необходимо создать новый Buildx сборщик:
+docker buildx create --name mybuilder --bootstrap --use 
+
+📚 Полезные ссылки на документацию Docker
+Эмуляция QEMU — не самый быстрый способ сборки мультиплатформенных образов. Можно почитать о [дополнительных способах сборки](https://docs.docker.com/build/building/multi-platform/).
+Подробнее про [Docker Container](https://docs.docker.com/build/drivers/docker-container/).
+Подробнее про [Docker Driver](https://docs.docker.com/build/drivers/docker/).
+
+
+
 
 
