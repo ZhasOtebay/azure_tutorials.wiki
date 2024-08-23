@@ -107,6 +107,6 @@ docker buildx create --name mybuilder --bootstrap --use
 Подробнее про [Docker Driver](https://docs.docker.com/build/drivers/docker/).
 
 
-
+📚 Дополнительные [примеры манифестов](https://github.com/docker/awesome-compose).
 
 
