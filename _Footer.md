@@ -20,6 +20,10 @@ capabilities:
 
 
 
+
+
+
+
 Рассмотрим по шагам, что происходит после того, как вы ввели команду docker run и нажали Enter:
 1️⃣ Docker-CLI отправляет команду run и все её аргументы dockerd посредством вызова REST API.  
 2️⃣ dockerd верифицирует корректность запроса, после чего проверяет, что образы доступны локально.
@@ -68,6 +72,18 @@ RUN addgroup --system app \
   && chown -R app:app /app/
 USER app
 
+
+
+
+Теперь для сервисного аккаунта нужны ключи авторизации, чтобы использовать на виртуальной машине yc-toolbox.  Удобнее всего воспользоваться утилитой yc, чтобы сохранить ключи сразу на виртуальной машине. Для этого на виртуальной машине yc-toolbox создайте ключи авторизации и сохраните их в файл ~/toolbox-sa-key.json:
+
+yc iam key create --service-account-name toolbox-sa -o ~/toolbox-sa-key.json
+
+Выполните команду, чтобы аутентифицироваться в Yandex Container Regity на виртуальной машине yc-toolbox:
+cat ~/toolbox-sa-key.json | docker login \
+  --username json_key \
+  --password-stdin \
+  cr.yandex 
 
 
 
