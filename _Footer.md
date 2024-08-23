@@ -59,3 +59,15 @@ capabilities:
 
 
 📚 [Удобная утилита dive](https://github.com/wagoodman/dive) для анализа слоёв сборки:
+
+
+
+# Добавляем пользователя и назначаем его на каталог приложения
+RUN addgroup --system app \
+  && adduser --system --group app \
+  && chown -R app:app /app/
+USER app
+
+
+
+
