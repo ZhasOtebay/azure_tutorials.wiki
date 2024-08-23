@@ -109,4 +109,16 @@ docker buildx create --name mybuilder --bootstrap --use
 
 📚 Дополнительные [примеры манифестов](https://github.com/docker/awesome-compose).
 
+📚 Полезные ссылки на документацию
+[Описание спецификации манифеста Docker Compose](https://docs.docker.com/compose/compose-file/)
+[История развития Docker Compose](https://docs.docker.com/compose/intro/history/)
+
+
+
+📚 Если вы хотите подробнее разобраться в параметрах Nginx, то посмотрите [документацию](https://nginx.org/ru/docs/).
+
+
+
+📚 Как переопределяются переменные при использовании нескольких манифестов, рекомендуем подробнее изучить в [документации](https://docs.docker.com/reference/cli/docker/compose/#specifying-multiple-compose-files).
+
 
