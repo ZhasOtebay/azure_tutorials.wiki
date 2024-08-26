@@ -1,3 +1,15 @@
+/: Root directory, the top level of the file system.
+/home: User home directories.
+/bin: Essential binary executables.
+/sbin: System administration binaries.
+/etc: Configuration files.
+/var: Variable data (logs, spool files).
+/usr: User programs and data.
+/lib: Shared libraries.
+/tmp: Temporary files.
+
+
+
 Welcome to the azure_tutorials wiki!
 
 zhas_ac [ ~ ]$ az vm create --resource-group learn-045b2e36-5e2d-47b0-b66f-1bb0b72086b7 --name my-vm --public-ip-sku Standard --image Ubuntu2204 -
