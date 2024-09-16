@@ -93,3 +93,59 @@ WantedBy=default.target
    35  sudo bin/kafka-server-start.sh config/server.properties
    36  cd kafka_2.13-3.8.0/
    37  sudo bin/kafka-server-start.sh config/server.properties
+
+
+-----------------------------------------------------------
+скрипт рандомной генерации в топик
+нужно установить pip install kafka-python
+
+
+#!/usr/bin/env python3
+
+import time
+import random
+import json
+from kafka import KafkaProducer
+
+# Конфигурация Kafka
+KAFKA_BROKER = 'localhost:9092'  # Адрес вашего Kafka брокера
+TOPIC = 'quickstart-events'        # Имя топика, куда будут отправляться сообщения
+
+# Возможные точки продаж
+branches = ['Branch1', 'Branch2', 'Branch3', 'Branch4', 'Branch5']
+
+# Возможные валюты
+currencies = ['USD', 'EUR', 'GBP', 'JPY', 'RUB']
+
+# Инициализация продюсера Kafka
+producer = KafkaProducer(
+    bootstrap_servers=KAFKA_BROKER,
+    value_serializer=lambda v: json.dumps(v).encode('utf-8')
+)
+
+def generate_random_message():
+    """Генерирует случайное сообщение с данными."""
+    branch = random.choice(branches)
+    currency = random.choice(currencies)
+    amount = random.uniform(100, 10000)  # Генерируем сумму от 100 до 10000
+    # Решаем, будет ли сумма положительной или отрицательной
+    if random.choice([True, False]):
+        amount = -amount
+    return {
+        'Branch': branch,
+        'Currency': currency,
+        'Amount': round(amount, 2)  # Округляем сумму до двух знаков после запятой
+    }
+
+def generate_messages():
+    """Генерирует 100 сообщений каждую секунду и отправляет их в Kafka."""
+    while True:
+        for _ in range(100):
+            message = generate_random_message()
+            producer.send(TOPIC, value=message)  # Отправляем сообщение в Kafka
+        producer.flush()  # Ждем, пока все сообщения будут отправлены
+        time.sleep(1)  # Ждем 1 секунду
+
+if __name__ == "__main__":
+    generate_messages()
+
