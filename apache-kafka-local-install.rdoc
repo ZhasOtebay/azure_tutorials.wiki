@@ -94,6 +94,19 @@ WantedBy=default.target
    36  cd kafka_2.13-3.8.0/
    37  sudo bin/kafka-server-start.sh config/server.properties
 
+----------------------------------------------------
+
+ bin/kafka-topics.sh --create --topic quickstart-events --bootstrap-server localhost:9092
+ 
+
+$ bin/kafka-topics.sh --describe --topic quickstart-events --bootstrap-server localhost:9092
+
+ 
+$ bin/kafka-console-producer.sh --topic quickstart-events --bootstrap-server localhost:9092
+
+
+$ bin/kafka-console-consumer.sh --topic quickstart-events --from-beginning --bootstrap-server localhost:9092
+
 
 -----------------------------------------------------------
 скрипт рандомной генерации в топик
