@@ -1,4 +1,6 @@
-  6  sudo apt -y install openjdk-11-jre
+ https://habr.com/ru/companies/otus/articles/727498/
+
+ 6  sudo apt -y install openjdk-11-jre
     7  wget https://dlcdn.apache.org/zookeeper/zookeeper-3.8.4/apache-zookeeper-3.8.4-bin.tar.gz
     8  ls
     9  sudo ls /opt/zookeeper
