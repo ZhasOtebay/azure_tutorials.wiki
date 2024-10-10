@@ -1,3 +1,10 @@
+how to install docker into another disk on windows os
+by PowerShell
+Start-Process -FilePath "Docker Desktop Installer.exe" -ArgumentList "install -accept-license --installation-dir='G:\docker_data\Docker' --wsl-default-data-root='G:\docker_data\wsl' --windows-containers-default-data-root='G:\docker_data\Default'" -Wait
+---------------------------
+
+
+
 /: Root directory, the top level of the file system.
 /home: User home directories.
 /bin: Essential binary executables.
